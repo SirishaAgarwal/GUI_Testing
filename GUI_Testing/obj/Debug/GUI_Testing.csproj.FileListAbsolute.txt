@@ -1,0 +1,11 @@
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\bin\Debug\GUI_Testing.exe.config
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\bin\Debug\GUI_Testing.exe
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\bin\Debug\GUI_Testing.pdb
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\obj\Debug\GUI_Testing.csproj.AssemblyReference.cache
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\obj\Debug\GUI_Testing.Form1.resources
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\obj\Debug\GUI_Testing.Properties.Resources.resources
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\obj\Debug\GUI_Testing.csproj.GenerateResource.cache
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\obj\Debug\GUI_Testing.csproj.CoreCompileInputs.cache
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\obj\Debug\GUI_Testing.exe
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\obj\Debug\GUI_Testing.pdb
+C:\Users\s117307\source\repos\GUI_Testing\GUI_Testing\obj\Debug\GUI_Testing.exe.config
